@@ -1,5 +1,6 @@
 import { useState } from "react"
 import axios from "axios"
+import Button from "./Button"
 
 const RandomQuote = () => {
 
@@ -33,12 +34,7 @@ const RandomQuote = () => {
                  <p className="mt-2 text-sm text-center">Click the button below to generate some advice!</p>
                 </>
             )}
-           
-            <button 
-            onClick={() => generateQuote()}
-            disabled={loading}
-            className={`mt-5 text-sm text-white rounded p-2 text-center flex items-center mx-auto 
-            ${loading ? 'bg-gray-400 cursor-not-allowed' : 'bg-black cursor-pointer'}`}>Give me advice</button>
+            <Button generateQuote={generateQuote} loading={loading} />
         </div>
         </div>
 
